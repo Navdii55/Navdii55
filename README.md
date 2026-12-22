@@ -5,10 +5,10 @@
 
 I'm a final-year B.Tech student from Mumbai, India, passionate about building intelligent systems that solve real-world problems.
 
-My primary interests are Computer Vision, Artificial Intelligence, and real-time AI applications. I enjoy turning ideas into functional products by combining AI models with practical software engineering.
+My primary interests include Computer Vision, Artificial Intelligence, Deep Learning and real-time AI applications. I enjoy transforming ideas into functional products by combining AI models, geometric processing and practical software engineering.
 
-- 🔭 Currently building AI-powered computer vision applications.
-- 🌱 Learning Deep Learning, Model Optimization and AI Deployment.
+- 🔭 Currently building MotionForge AI and advanced computer vision applications.
+- 🌱 Learning Deep Learning, 3D Reconstruction, Model Optimization and AI Deployment.
 - 💻 Interested in Computer Vision, AI Engineering and Machine Learning.
 - ⚡ Beyond technology, I'm a Taekwondo Black Belt.
 
@@ -27,13 +27,18 @@ My primary interests are Computer Vision, Artificial Intelligence, and real-time
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
+![Grounding DINO](https://img.shields.io/badge/Grounding%20DINO-6C47FF?style=flat-square)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
 
 ### Backend & Frontend
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 ### Databases
@@ -57,9 +62,11 @@ My primary interests are Computer Vision, Artificial Intelligence, and real-time
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
+| [MotionForge AI](https://github.com/Navdii55/MotionForge-AI) | AI-powered markerless motion capture studio featuring real-time body and finger tracking, 3D skeletal reconstruction, motion stabilization and live analytics. Currently under active development. [▶ Watch Showcase](https://youtu.be/ZBa-7qrCTHk) | Python, MediaPipe, OpenCV, NumPy, FastAPI, WebSockets, Three.js |
+| VisionSearch AI | Natural language-based object detection and localization system using open-vocabulary visual grounding and text-conditioned object search. | Python, PyTorch, Grounding DINO, OpenCV |
 | [Vision Track AI](https://github.com/Navdii55/Vision-Track-AI) | Real-time object detection, tracking, counting and visual analytics platform. | Python, YOLO, OpenCV, FastAPI |
 | [Hand Gesture Virtual Mouse](https://github.com/Navdii55/Hand-Gesture-Based-Virtual-Mouse) | Touchless computer interaction using real-time hand tracking and gesture recognition. | Python, OpenCV, MediaPipe, PyAutoGUI |
-| [DocuMind AI](https://github.com/Navdii55/DocuMind-AI) | AI-powered document application. | Artificial Intelligence |
+| [DocuMind AI](https://github.com/Navdii55/DocuMind-AI) | Intelligent document processing, OCR, semantic search, summarization and document question answering. | Python, FastAPI, FAISS, Tesseract |
 | [Ticket Flow CRM](https://github.com/Navdii55/Ticket-Flow-CRM) | Full-stack CRM application for managing support tickets and workflows. | FastAPI, React, SQL |
 | [Website Content and Time Analyzer](https://github.com/Navdii55/Website-Content-and-Time-Analyzer) | Browser-based website activity tracking, usage analytics and reporting. | JavaScript, Chrome Extension APIs |
 
@@ -67,13 +74,24 @@ My primary interests are Computer Vision, Artificial Intelligence, and real-time
 
 ## 🔬 Currently Working On
 
-### AI Powered Virtual Fitting Room
+### MotionForge AI
 
-A computer vision system focused on virtual try-on, body measurement estimation, garment size recommendations and fit analysis.
+Improving real-time tracking performance and developing humanoid avatar retargeting, facial motion tracking, motion recording and industry-standard animation exports.
 
-### SpatialMind
+![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-orange?style=flat-square)
+
+[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Navdii55/MotionForge-AI)
+[![YouTube](https://img.shields.io/badge/YouTube-Product%20Showcase-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/ZBa-7qrCTHk)
+
+### AI-Powered Virtual Fitting Room
+
+A computer vision system focused on virtual try-on, body measurement estimation, garment size recommendations and intelligent fit analysis.
+
+### SpatialMind — AI That Understands Your Surroundings
 
 An AI-powered spatial understanding system exploring open-vocabulary object detection and real-time environmental perception.
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://spatialmind-iqoo.netlify.app)
 
 ---
 
@@ -82,7 +100,11 @@ An AI-powered spatial understanding system exploring open-vocabulary object dete
 - Advanced Computer Vision
 - Deep Learning Architectures
 - Vision Transformers
+- Vision-Language Models
 - Open-Vocabulary Object Detection
+- Human Pose Estimation
+- 3D Reconstruction and Motion Capture
+- Skeletal Animation and Avatar Retargeting
 - Model Optimization and Real-Time Inference
 - AI System Design and Deployment
 - Data Structures and Algorithms using Python
@@ -104,11 +126,15 @@ An AI-powered spatial understanding system exploring open-vocabulary object dete
 
 ## 🤝 Let's Connect
 
-I'm interested in opportunities involving Computer Vision, AI Engineering, Machine Learning and intelligent software development.
+I'm interested in internship, research and collaboration opportunities involving Computer Vision, AI Engineering, Machine Learning and intelligent software development.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Navdii55-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Navdii55)
+[![GitHub](https://img.shields.io/badge/GitHub-Navdii55-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Navdii55)
 
 ---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Navdii55&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
+</p>
 
 <p align="center">
   <i>Building intelligent systems that see, understand, and solve.</i>
