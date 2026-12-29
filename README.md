@@ -63,7 +63,7 @@ My primary interests include Computer Vision, Artificial Intelligence, Deep Lear
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
 | [MotionForge AI](https://github.com/Navdii55/MotionForge-AI) | AI-powered markerless motion capture studio featuring real-time body and finger tracking, 3D skeletal reconstruction, motion stabilization and live analytics. Currently under active development. [▶ Watch Showcase](https://youtu.be/ZBa-7qrCTHk) | Python, MediaPipe, OpenCV, NumPy, FastAPI, WebSockets, Three.js |
-| VisionSearch AI | Natural language-based object detection and localization system using open-vocabulary visual grounding and text-conditioned object search. | Python, PyTorch, Grounding DINO, OpenCV |
+| [VisionSearch AI](https://github.com/Navdii55/VisionSearch-AI) | AI-powered, natural language-based object search for images and live webcam feeds. Features open-vocabulary detection, intelligent attribute-based search, optical-flow tracking, optional SAM 2.1 segmentation and real-time visual localization. | Python, PyTorch, Grounding DINO, OpenCV, NumPy, CLIP, SAM 2.1 |
 | [Vision Track AI](https://github.com/Navdii55/Vision-Track-AI) | Real-time object detection, tracking, counting and visual analytics platform. | Python, YOLO, OpenCV, FastAPI |
 | [Hand Gesture Virtual Mouse](https://github.com/Navdii55/Hand-Gesture-Based-Virtual-Mouse) | Touchless computer interaction using real-time hand tracking and gesture recognition. | Python, OpenCV, MediaPipe, PyAutoGUI |
 | [DocuMind AI](https://github.com/Navdii55/DocuMind-AI) | Intelligent document processing, OCR, semantic search, summarization and document question answering. | Python, FastAPI, FAISS, Tesseract |
